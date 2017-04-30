@@ -1,4 +1,4 @@
-Sehe:
+Siehe:
 
 [SunSpec_Modbus-TI-en-15](http://www.sma.de/fileadmin/content/landingpages/pl/FAQ/SunSpec_Modbus-TI-en-15.pdf)7
 
